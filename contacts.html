@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="description" content="Записаться центра «Дом, где живут как соседи».">
+  <title>Записаться | Дом, где живут как соседи</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%23254235'/%3E%3Cpath d='M8 32V22l6-5 5 4v11m0 0V16l5-4 5 4v16m0 0V21l5-4 6 5v10zM8 32h32' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="booking.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 32V16l7-6 7 6v16M15 32V12l7-7 7 7v20M28 32V16l7-6 7 6v16M2 32h40M7 25h4m9-4h4m9 4h4"/>
+        </svg>
+        <span>Дом, где живут<br>как соседи</span>
+      </a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+      <nav class="nav" id="navigation" aria-label="Основное меню" data-open="false">
+        <a href="index.html">Главная</a>
+        <a href="territory.html">Территория</a>
+        <a href="program.html">Программа</a>
+        <a href="workshops.html">Мастерские</a>
+        <a href="family.html">Близким</a>
+        <a href="contacts.html" aria-current="page" class="nav-book">Записаться</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section booking" id="booking" aria-labelledby="booking-title">
+      <div class="wrap split">
+        <div>
+          <h1 id="booking-title">Запись на консультацию</h1>
+          <p class="lede">На первой встрече можно рассказать, какая помощь нужна, и задать вопросы о программе и жизни в доме.</p>
+        </div>
+        <div class="booking-card">
+          <p class="small" id="booking-mode">Демонстрационная форма. Для проверки используйте условные имя и номер.</p>
+          <form id="booking-form" method="post" aria-describedby="booking-mode">
+            <div class="field"><label for="booking-name">Как к вам обращаться</label><input id="booking-name" name="name" autocomplete="given-name" required minlength="2" maxlength="70"></div>
+            <div class="field"><label for="booking-phone">Телефон для связи</label><input id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="24" placeholder="+7 (___) ___-__-__"></div>
+            <div class="field"><label for="booking-topic">Цель обращения</label><select id="booking-topic" name="topic"><option value="consultation">Первая консультация</option><option value="visit">Знакомство с домом</option><option value="program">Вопросы о программе</option><option value="workshops">Мастерские и заказы</option></select></div>
+            <div class="consent-check"><input id="booking-consent" name="consent" type="checkbox" required><div><label for="booking-consent">Даю согласие на обработку контактных данных</label><br><button class="link-button" type="button" data-document="consent">Текст согласия</button></div></div>
+            <button type="submit" class="button" id="booking-submit" disabled>Проверить форму</button>
+            <p class="form-status" role="status" id="booking-status"></p>
+          </form>
+          <noscript><p>Для работы формы требуется JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="visit-title">Дорога из Москвы</h2>
+          <p>Ориентир для проезда — район Павловской Слободы и Аносино, муниципальный округ Истра.</p>
+          <h3>На машине</h3>
+          <p>По Новорижскому шоссе в сторону Павловской Слободы.</p>
+          <h3>Общественным транспортом</h3>
+          <p>МЦД-2 до Нахабина, затем автобус в сторону Павловской Слободы.</p>
+        </div>
+        <div id="consultation">
+          <h2>Первая консультация</h2>
+          <p>На встрече обсуждаем распорядок дня, условия проживания и поддержку после выезда. Участники и их близкие могут задать вопросы о программе.</p>
+          <div class="faq">
+            <details><summary>Как устроено проживание?
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg>
+            </summary><p>В каждом доме есть спальни, санузлы и гостиная для двух групп.</p></details>
+            <details><summary>Где проходят занятия?
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg>
+            </summary><p>К третьему дому примыкает общая зона с мастерской, залом для групп и кабинетом для индивидуальных встреч.</p></details>
+            <details><summary>Что входит в программу?
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg>
+            </summary><p>Проживание в малой группе, встречи с куратором, групповые занятия и добровольные мастер-классы.</p></details>
+            <details><summary>Может ли близкий обратиться первым?
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg>
+            </summary><p>Да. На первой встрече можно узнать об условиях проживания и задать вопросы о программе. Участие в ней обсуждается с самим человеком.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap pricing-grid">
+        <div><h2 id="pricing-title">Проживание и программа</h2><p class="lede">В одном пакете собраны проживание, повседневные расходы и занятия по программе.</p></div>
+        <div class="price-paper">
+          <h3>Три месяца в центре</h3>
+          <p class="price-number" data-price>150 000 ₽</p>
+          <p class="small" data-price-caption>В месяц. Пример стоимости, полный курс — 450 000 ₽.</p>
+          <ul><li>Место в одном из трёх домов и питание</li><li>Встречи с куратором и групповые занятия</li><li>Добровольные мастер-классы и сопровождение после выезда</li></ul>
+          <a class="button" href="#booking">Записаться на консультацию</a>
+        </div>
+      </div>
+    </section>
+    <section class="documents" id="documents" aria-labelledby="documents-title">
+      <div class="wrap">
+        <h2 id="documents-title">Сведения о центре</h2>
+        <p class="lede">Реквизиты, условия оказания услуг и документы для обращения.</p>
+        <div class="doc-grid">
+          <dl class="doc-list">
+            <div><dt>Исполнитель услуг</dt><dd data-legal="operator">Сведения не указаны</dd></div>
+            <div><dt>ИНН и ОГРН</dt><dd data-legal="registration">Сведения не указаны</dd></div>
+            <div><dt>Адрес</dt><dd data-legal="address">Сведения не указаны</dd></div>
+            <div><dt>График работы</dt><dd data-legal="hours">Сведения не указаны</dd></div>
+          </dl>
+          <dl class="doc-list">
+            <div><dt>Контакты</dt><dd data-legal="contact">Сведения не указаны</dd></div>
+            <div><dt>Договор на услуги</dt><dd data-legal="contract">Документ не размещён</dd></div>
+            <div><dt>Прайс-лист</dt><dd data-legal="priceList">Документ не размещён</dd></div>
+            <div><dt>Медицинская лицензия</dt><dd data-legal="license">Сведения не указаны</dd></div>
+          </dl>
+        </div>
+        <div class="doc-actions">
+          <button type="button" class="link-button" data-document="privacy">Политика обработки персональных данных</button>
+          <button type="button" class="link-button" data-document="consent">Согласие на обработку персональных данных</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>Дом, где живут как соседи</span>
+      <span>Концепция загородного реабилитационного центра</span>
+      <div class="footer-nav"><a class="text-link" href="contacts.html#documents">Документы</a><button type="button" class="link-button" id="readable" aria-pressed="false">Крупный текст</button><a class="text-link" href="#top">Наверх</a></div>
+    </div>
+  </footer>
+  <dialog class="legal-dialog" id="legal-dialog" aria-labelledby="legal-title">
+    <h2 id="legal-title"></h2>
+    <p id="legal-content"></p>
+    <form method="dialog"><button class="button" autofocus>Закрыть</button></form>
+  </dialog>
+</body>
+</html>
